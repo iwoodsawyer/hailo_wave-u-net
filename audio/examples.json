@@ -1,0 +1,97 @@
+{
+  "dataset_doi": "https://doi.org/10.7488/ds/2117",
+  "mirror_revision": "02bc68c5ad97ca55b9b7f3a7edd101585b0434e3",
+  "license": "CC-BY-4.0",
+  "attribution": "Cassia Valentini-Botinhao, University of Edinburgh, CSTR (2017); see audio/README.md and NOTICE.md",
+  "selection": "Lexicographically first test recording for each test speaker; not chosen by enhancement score",
+  "modifications": "Resampled/downmixed originals to mono 16 kHz PCM16; ONNX/HEF enhancement uses these packaged noisy WAVs, without peak normalization",
+  "metrics_note": "Demo metrics use the packaged PCM16 clean/noisy inputs and floating-point model predictions, before enhanced PCM16 export; small resampling/rounding differences from original full-test inputs are expected",
+  "records": [
+    {
+      "original_utterance": "p232_001.wav",
+      "source_sha256": {
+        "noisy": "b573339154dd3f05d971ca9f721c0e25867426ef39afc7806c31bc7f7fb36050",
+        "clean": "58976c41995f22917a143bf00654bf54e86525ee15e729c7a805b8eef28849c3"
+      },
+      "resampling_pcm16_clipped_samples": {
+        "noisy": 0,
+        "clean": 0
+      },
+      "packaged_sha256": {
+        "noisy": "25e0cec158624ab8bcc2cfb7cba96917e092b96af7d04e441a8b9c9514c8e298",
+        "clean": "c397ea1cfd92262e9dcb799398d206a9c8f1036cf1612cc1d00fa323867024c6",
+        "onnx": "f8d87cffc4ea7b204d33d10ceb6d8740190d66184daa264ee78359aae96ddba9",
+        "hailo": "273e3c8e1d38738413d775d0651b6e7a79abeaec2c1f8ae4a8a724b3d46dd05d"
+      },
+      "samples": 27861,
+      "duration_seconds": 1.7413125,
+      "float_prediction_metrics": {
+        "noisy": {
+          "stoi": 0.8964974359098853,
+          "pesq_wb": 2.9245057106018066
+        },
+        "onnx": {
+          "stoi": 0.883794870725984,
+          "pesq_wb": 3.552039861679077
+        },
+        "hailo": {
+          "stoi": 0.8712965533295913,
+          "pesq_wb": 3.1020309925079346
+        }
+      },
+      "models": {
+        "onnx": {
+          "sha256": "59beeed2e854f208bacccc204906c42b27d1678f3946cc1a6a86e4669f8c6e62",
+          "pcm16_clipped_samples": 0
+        },
+        "hailo": {
+          "sha256": "9975c550fb25b1f0a3145950133790ee16ce5d6fca24d87b1a27c43c4bb6ccec",
+          "pcm16_clipped_samples": 0
+        }
+      }
+    },
+    {
+      "original_utterance": "p257_001.wav",
+      "source_sha256": {
+        "noisy": "0e12d64b868c8ad885237b01f32757b31ed38d3f0745acf3df22603273ef5c82",
+        "clean": "7f6eed44c7831cf9aa979d7eb53c7a9f7e4e0b75576d2d0e7741ba4377724be0"
+      },
+      "resampling_pcm16_clipped_samples": {
+        "noisy": 0,
+        "clean": 0
+      },
+      "packaged_sha256": {
+        "noisy": "fe5b2638b2f2028a06bffc52e1f123dc2b67ba34f790818288eac7531d654e38",
+        "clean": "a0081f28c60198ad6a8da2c6a2c960ae52900aea3ce091e12b5e0dcc239ab77a",
+        "onnx": "88be85fa085d1ee496312cca15a36785fd0ef722451e851b65790e5f9ef2251e",
+        "hailo": "221b58e3aca4a7df79523a18a0f826c1f6f302debee4ab2a3142b79680ffaa07"
+      },
+      "samples": 35513,
+      "duration_seconds": 2.2195625,
+      "float_prediction_metrics": {
+        "noisy": {
+          "stoi": 0.9767199849982681,
+          "pesq_wb": 2.7616889476776123
+        },
+        "onnx": {
+          "stoi": 0.9232339239019821,
+          "pesq_wb": 2.9615092277526855
+        },
+        "hailo": {
+          "stoi": 0.8821797025807175,
+          "pesq_wb": 2.4993698596954346
+        }
+      },
+      "models": {
+        "onnx": {
+          "sha256": "59beeed2e854f208bacccc204906c42b27d1678f3946cc1a6a86e4669f8c6e62",
+          "pcm16_clipped_samples": 0
+        },
+        "hailo": {
+          "sha256": "9975c550fb25b1f0a3145950133790ee16ce5d6fca24d87b1a27c43c4bb6ccec",
+          "pcm16_clipped_samples": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "Valentini VoiceBank-DEMAND 824-utterance test set",
+  "backend": "onnx",
+  "model_sha256": "59beeed2e854f208bacccc204906c42b27d1678f3946cc1a6a86e4669f8c6e62",
+  "model_file": "release-assets/waveunet.onnx",
+  "sampling_rate": 16000,
+  "window_samples": 16384,
+  "aggregation": "50% overlap, periodic Hamming, summed without normalization",
+  "metric": "utterance mean; pystoi standard and wideband PESQ, clean as reference",
+  "evaluated_files": 824,
+  "available_files": 824,
+  "complete_input_directory": true,
+  "metric_versions": {
+    "pystoi": "0.4.1",
+    "pesq": "0.0.4"
+  },
+  "noisy": {
+    "stoi": 0.9210894342640091,
+    "pesq_wb": 1.966752198859326
+  },
+  "enhanced": {
+    "stoi": 0.9335356285988498,
+    "pesq_wb": 2.6273296006674904
+  },
+  "seconds": 280.9070000000065,
+  "comparison_caveat": "Published Mayavoz scores use its own test segmentation, model durations, resampling and metric call order; these full-utterance scores are not an exact reproduction.",
+  "packaging_note": "Only the original local model path was normalized; measured scores and records are unchanged."
+}

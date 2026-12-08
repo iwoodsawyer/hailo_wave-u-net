@@ -1,0 +1,11 @@
+{
+  "backend": "hailo",
+  "model_sha256": "9975c550fb25b1f0a3145950133790ee16ce5d6fca24d87b1a27c43c4bb6ccec",
+  "input_sha256": "25e0cec158624ab8bcc2cfb7cba96917e092b96af7d04e441a8b9c9514c8e298",
+  "output_sha256": "273e3c8e1d38738413d775d0651b6e7a79abeaec2c1f8ae4a8a724b3d46dd05d",
+  "sample_rate": 16000,
+  "samples": 27861,
+  "aggregation": "50% overlap, periodic Hamming, summed without normalization",
+  "pcm16_clipped_samples": 0,
+  "peak_normalization": false
+}

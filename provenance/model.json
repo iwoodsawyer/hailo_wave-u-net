@@ -1,0 +1,62 @@
+{
+  "model": "Mayavoz Wave-U-Net, Valentini 28-speaker pretrained speech enhancement",
+  "task": "mono speech enhancement; not speaker separation",
+  "sampling_rate": 16000,
+  "window_samples": 16384,
+  "onnx_input": {"name": "noisy", "shape": [1, 1, 16384, 1], "dtype": "float32", "layout": "NCHW"},
+  "onnx_output": {"name": "enhanced", "shape": [1, 1, 16384, 1], "dtype": "float32", "layout": "NCHW"},
+  "hef_input": {"shape": [16384, 1, 1], "native_dtype": "uint8", "layout": "NHWC without batch"},
+  "hef_output": {"shape": [16384, 1, 1], "native_dtype": "uint16", "layout": "NHWC without batch"},
+  "runtime_io": "HailoRT FLOAT32 host streams; runtime quantizes/dequantizes",
+  "source": {
+    "repository": "https://github.com/shahules786/mayavoz",
+    "revision": "7133670252c9e24dd55ea045791b310d83b73d1c",
+    "file": "mayavoz/models/waveunet.py",
+    "sha256": "d66a811a708b228a98b7f45ff250574d70b5a35621584ab17fc05db7249b43b8",
+    "license": "MIT"
+  },
+  "weights": {
+    "repository": "https://huggingface.co/shahules786/mayavoz-waveunet-valentini-28spk",
+    "revision": "96cec50659799abf06095a5f0a299415b8244591",
+    "url": "https://huggingface.co/shahules786/mayavoz-waveunet-valentini-28spk/resolve/96cec50659799abf06095a5f0a299415b8244591/pytorch_model.ckpt",
+    "sha256": "66cdd3a498c3b759dfe70e4d04b4783b8d326b641d554e4bb27b8e2b3bb8465d",
+    "license": "Apache-2.0, as declared by the pinned model card"
+  },
+  "build": {
+    "dfc": "5.5.0",
+    "hardware": "hailo10h",
+    "optimization_level": 1,
+    "compression_level": 0,
+    "batch_size": 1,
+    "a16_w16_layers": ["waveunet/conv17", "waveunet/conv19", "waveunet/conv20"],
+    "ew_add_fusing": "disabled",
+    "bias_correction": "default, enabled in the measured build",
+    "calibration_windows": 80,
+    "calibration_archive_sha256": "7ab9de27d37c96a25edac2f2a730a108b7c534cc11a2a134ab35b65decf72319",
+    "calibration_array_sha256": "a9ab82c16c05b442c84c631173cde3507ccca1bcbde60384c4d49e769ef606b7",
+    "contexts": 3,
+    "runtime": "5.5.0",
+    "firmware": "5.5.0",
+    "bit_identical_rebuild_guaranteed": false
+  },
+  "release_models": {
+    "onnx": {
+      "filename": "waveunet.onnx",
+      "sha256": "59beeed2e854f208bacccc204906c42b27d1678f3946cc1a6a86e4669f8c6e62",
+      "license": "Apache-2.0"
+    },
+    "hef": {
+      "filename": "waveunet.hef",
+      "sha256": "9975c550fb25b1f0a3145950133790ee16ce5d6fca24d87b1a27c43c4bb6ccec",
+      "license": "Apache-2.0; Hailo tools/runtime are separately licensed"
+    }
+  },
+  "quality": {
+    "dataset": "824 Valentini VoiceBank-DEMAND test utterances, speakers p232 and p257",
+    "noisy": {"stoi": 0.9210894342640091, "pesq_wb": 1.966752198859326},
+    "onnx": {"stoi": 0.9335356285988498, "pesq_wb": 2.6273296006674904},
+    "hef": {"stoi": 0.9299318351973614, "pesq_wb": 2.4626191770567476},
+    "hardware_execution_verified": true,
+    "independent_certification": false
+  }
+}

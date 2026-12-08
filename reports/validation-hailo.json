@@ -1,0 +1,28 @@
+{
+  "dataset": "80 speaker-disjoint 56-speaker conversion-validation utterances",
+  "backend": "hailo",
+  "model_sha256": "9975c550fb25b1f0a3145950133790ee16ce5d6fca24d87b1a27c43c4bb6ccec",
+  "model_file": "release-assets/waveunet.hef",
+  "sampling_rate": 16000,
+  "window_samples": 16384,
+  "aggregation": "50% overlap, periodic Hamming, summed without normalization",
+  "metric": "utterance mean; pystoi standard and wideband PESQ, clean as reference",
+  "evaluated_files": 80,
+  "available_files": 80,
+  "complete_input_directory": true,
+  "metric_versions": {
+    "pystoi": "0.4.1",
+    "pesq": "0.0.4"
+  },
+  "noisy": {
+    "stoi": 0.861379826085295,
+    "pesq_wb": 1.5251706272363663
+  },
+  "enhanced": {
+    "stoi": 0.898168046071931,
+    "pesq_wb": 2.2409486949443815
+  },
+  "seconds": 44.56299999996554,
+  "comparison_caveat": "Published Mayavoz scores use its own test segmentation, model durations, resampling and metric call order; these full-utterance scores are not an exact reproduction.",
+  "packaging_note": "Only the original local model path was normalized; measured scores and records are unchanged."
+}

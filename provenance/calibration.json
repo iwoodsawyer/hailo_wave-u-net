@@ -1,0 +1,508 @@
+{
+  "dataset": "Valentini-Botinhao noisy speech database",
+  "doi": "https://doi.org/10.7488/ds/2117",
+  "mirror": "https://huggingface.co/datasets/mrfakename/noisy-speech-files",
+  "mirror_revision": "02bc68c5ad97ca55b9b7f3a7edd101585b0434e3",
+  "license": "CC-BY-4.0",
+  "selection": "Seed 137; one distinct speaker per each available noise/SNR pair; p257 and p232 excluded",
+  "sampling_rate": 16000,
+  "window_samples": 16384,
+  "windows": 80,
+  "speakers": 40,
+  "array_sha256": "a9ab82c16c05b442c84c631173cde3507ccca1bcbde60384c4d49e769ef606b7",
+  "original_archive_sha256": "7ab9de27d37c96a25edac2f2a730a108b7c534cc11a2a134ab35b65decf72319",
+  "excluded_validation_and_test_speakers": [
+    "p232",
+    "p234",
+    "p241",
+    "p251",
+    "p255",
+    "p257",
+    "p260",
+    "p271",
+    "p272",
+    "p295"
+  ],
+  "records": [
+    {
+      "file": "p237_219.wav",
+      "speaker": "p237",
+      "noise": "car",
+      "source_snr_db": 0,
+      "sha256": "4f925978944a019bcdc7cfad6a453381e5c713cbd1523c4a0150b4a738b2a0d8",
+      "starts": [
+        0,
+        17856
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p237_219.wav"
+    },
+    {
+      "file": "p245_312.wav",
+      "speaker": "p245",
+      "noise": "metro",
+      "source_snr_db": 15,
+      "sha256": "f1b4c8603a4522b8f77ef1f8a47d85cbeac8ed49d47f71aba43396cb6b4bf68c",
+      "starts": [
+        0,
+        23100
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p245_312.wav"
+    },
+    {
+      "file": "p246_102.wav",
+      "speaker": "p246",
+      "noise": "meeting",
+      "source_snr_db": 5,
+      "sha256": "6665b5585e2bae03622f20d8f5b224491dad825f49695869703b673ab5a0bdef",
+      "starts": [
+        0,
+        41409
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p246_102.wav"
+    },
+    {
+      "file": "p247_049.wav",
+      "speaker": "p247",
+      "noise": "cafeteria",
+      "source_snr_db": 0,
+      "sha256": "2bde0bc4536f6d8599197a04974086b8c028588721303f12ba3e88b569c9da94",
+      "starts": [
+        0,
+        36238
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p247_049.wav"
+    },
+    {
+      "file": "p248_367.wav",
+      "speaker": "p248",
+      "noise": "traffic",
+      "source_snr_db": 10,
+      "sha256": "0e5028994d392074511df32d7ee49c11e6ec67f793d24da66e5116a5b6467f02",
+      "starts": [
+        0,
+        25651
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p248_367.wav"
+    },
+    {
+      "file": "p249_337.wav",
+      "speaker": "p249",
+      "noise": "traffic",
+      "source_snr_db": 5,
+      "sha256": "789f91d43aa8b6fc786a13264257d68cc201fd150984275f839a2c9595ba7369",
+      "starts": [
+        0,
+        44651
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p249_337.wav"
+    },
+    {
+      "file": "p263_365.wav",
+      "speaker": "p263",
+      "noise": "traffic",
+      "source_snr_db": 15,
+      "sha256": "8a7fd99ffb8e8ae1d6bf0019a03227ce5973569e12081d40692f6d7f64d9851a",
+      "starts": [
+        0,
+        22510
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p263_365.wav"
+    },
+    {
+      "file": "p264_358.wav",
+      "speaker": "p264",
+      "noise": "restaurant",
+      "source_snr_db": 10,
+      "sha256": "5aaad02ebac772ae4a38e17862e803dc98c02579b0fced623f138b757aa8d352",
+      "starts": [
+        0,
+        20608
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p264_358.wav"
+    },
+    {
+      "file": "p265_103.wav",
+      "speaker": "p265",
+      "noise": "meeting",
+      "source_snr_db": 10,
+      "sha256": "7cc40282c76d94c9d6c82338b9d5c8a464b8925d785a66adfb580a3161137f86",
+      "starts": [
+        0,
+        45511
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p265_103.wav"
+    },
+    {
+      "file": "p266_320.wav",
+      "speaker": "p266",
+      "noise": "ssn",
+      "source_snr_db": 5,
+      "sha256": "b457c793153a2043ca580aae440037b892efea98ab12e061b2f615be34e1eab3",
+      "starts": [
+        0,
+        37011
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p266_320.wav"
+    },
+    {
+      "file": "p275_134.wav",
+      "speaker": "p275",
+      "noise": "cafeteria",
+      "source_snr_db": 15,
+      "sha256": "17c78d50988fa02ebb0de85de1621a73ae5dadef70e42b22082bb7820dcb8be2",
+      "starts": [
+        0,
+        21526
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p275_134.wav"
+    },
+    {
+      "file": "p281_404.wav",
+      "speaker": "p281",
+      "noise": "station",
+      "source_snr_db": 0,
+      "sha256": "6c14cfef540f917ffe805f004b5473b7940979c3d2b4a4ed4ebb4b2e4b5aa63b",
+      "starts": [
+        0,
+        42878
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p281_404.wav"
+    },
+    {
+      "file": "p283_366.wav",
+      "speaker": "p283",
+      "noise": "traffic",
+      "source_snr_db": 0,
+      "sha256": "4da80af63f0d1502d4eee31913e2ae5c86de8a21740e1ca23d4aba7799e56c70",
+      "starts": [
+        0,
+        19263
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p283_366.wav"
+    },
+    {
+      "file": "p284_011.wav",
+      "speaker": "p284",
+      "noise": "car",
+      "source_snr_db": 5,
+      "sha256": "53e732cb11b70bd1d75fe771330659c9c585d9736ea9d1ab068cbd59ab7da498",
+      "starts": [
+        0,
+        61969
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p284_011.wav"
+    },
+    {
+      "file": "p285_337.wav",
+      "speaker": "p285",
+      "noise": "car",
+      "source_snr_db": 15,
+      "sha256": "67c1fbd2938a6602078be3434becfb04591a765b75ccbd0d15d540c737757da6",
+      "starts": [
+        0,
+        7077
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p285_337.wav"
+    },
+    {
+      "file": "p292_316.wav",
+      "speaker": "p292",
+      "noise": "metro",
+      "source_snr_db": 5,
+      "sha256": "b4d4b0224ef08f69b2d948a10d1bd2ecf2700229760ea63e2105cd43b8111891",
+      "starts": [
+        0,
+        23296
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p292_316.wav"
+    },
+    {
+      "file": "p293_376.wav",
+      "speaker": "p293",
+      "noise": "cafeteria",
+      "source_snr_db": 5,
+      "sha256": "1ca0a5963524700958e1dd34b3a1417686a18916de9083e7e295d3245a58da16",
+      "starts": [
+        0,
+        19936
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p293_376.wav"
+    },
+    {
+      "file": "p298_233.wav",
+      "speaker": "p298",
+      "noise": "ssn",
+      "source_snr_db": 0,
+      "sha256": "905a6733371772e691f16ed07aab1377ed620149d412071e8d6085a0f6fe901c",
+      "starts": [
+        0,
+        58496
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p298_233.wav"
+    },
+    {
+      "file": "p299_041.wav",
+      "speaker": "p299",
+      "noise": "babble",
+      "source_snr_db": 15,
+      "sha256": "7276017d7a1fb0afe368eef9b5a888b9236eb40486b38f8d7a948ed9cf75c54d",
+      "starts": [
+        0,
+        38816
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p299_041.wav"
+    },
+    {
+      "file": "p301_053.wav",
+      "speaker": "p301",
+      "noise": "kitchen",
+      "source_snr_db": 15,
+      "sha256": "05de3750200323d04c9009ccdb3ab7c67dcd6c7d17419122e490bae3db55e85a",
+      "starts": [
+        0,
+        44896
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p301_053.wav"
+    },
+    {
+      "file": "p303_270.wav",
+      "speaker": "p303",
+      "noise": "ssn",
+      "source_snr_db": 15,
+      "sha256": "298c6cec4e7fdb8980ebb4525d6ecb00a63f78d73d1a2662160cb0133c3fb3e0",
+      "starts": [
+        0,
+        32256
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p303_270.wav"
+    },
+    {
+      "file": "p304_182.wav",
+      "speaker": "p304",
+      "noise": "meeting",
+      "source_snr_db": 0,
+      "sha256": "6e2a70ec1ef8ab6a5fd3936f5122e48df76400ac6f62304151a6d919edf914f9",
+      "starts": [
+        0,
+        24096
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p304_182.wav"
+    },
+    {
+      "file": "p305_407.wav",
+      "speaker": "p305",
+      "noise": "station",
+      "source_snr_db": 10,
+      "sha256": "078db1740f44e7e0ff6c30e6e885a1526dbc334334c6c63e2a1f275cd72de77d",
+      "starts": [
+        0,
+        13681
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p305_407.wav"
+    },
+    {
+      "file": "p308_368.wav",
+      "speaker": "p308",
+      "noise": "cafeteria",
+      "source_snr_db": 10,
+      "sha256": "fc1c19129dfbc27c9364158b4a1ba4bd6292b585f647c001b9a42c7a9c091984",
+      "starts": [
+        0,
+        27936
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p308_368.wav"
+    },
+    {
+      "file": "p310_204.wav",
+      "speaker": "p310",
+      "noise": "babble",
+      "source_snr_db": 10,
+      "sha256": "9b6d969bdaa16f2b0ca7aa4336b29a0c8ed85cc6ad4608f322a87b5f5e968508",
+      "starts": [
+        0,
+        25857
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p310_204.wav"
+    },
+    {
+      "file": "p312_264.wav",
+      "speaker": "p312",
+      "noise": "metro",
+      "source_snr_db": 10,
+      "sha256": "db1bb97e8aa580130ca5e222b44dfa67f2e5f582e57432a8f63747b0bf46e09e",
+      "starts": [
+        0,
+        33558
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p312_264.wav"
+    },
+    {
+      "file": "p314_264.wav",
+      "speaker": "p314",
+      "noise": "metro",
+      "source_snr_db": 0,
+      "sha256": "f0edf4a191d2a9d0b1bfb298b695540a8144e8504e7845e7be9880403093d746",
+      "starts": [
+        0,
+        22708
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p314_264.wav"
+    },
+    {
+      "file": "p316_393.wav",
+      "speaker": "p316",
+      "noise": "ssn",
+      "source_snr_db": 10,
+      "sha256": "4c0bba233771d5b358c123253831de81bf999ffa47d28daa49489922efea8e97",
+      "starts": [
+        0,
+        25476
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p316_393.wav"
+    },
+    {
+      "file": "p326_336.wav",
+      "speaker": "p326",
+      "noise": "kitchen",
+      "source_snr_db": 0,
+      "sha256": "c2fbddfd547c454557ca7ac0ef7cc676af34e43dd798a09c9ebe9f0ab2ccedd3",
+      "starts": [
+        0,
+        30252
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p326_336.wav"
+    },
+    {
+      "file": "p335_256.wav",
+      "speaker": "p335",
+      "noise": "kitchen",
+      "source_snr_db": 10,
+      "sha256": "34edd18814c617de1e68d0e1a413641391693bfd8c662b88067cb01bb658b63a",
+      "starts": [
+        0,
+        52096
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p335_256.wav"
+    },
+    {
+      "file": "p336_198.wav",
+      "speaker": "p336",
+      "noise": "station",
+      "source_snr_db": 5,
+      "sha256": "e1257c73d5a2c0899f34dfa6622a3522a749b0dae26d6caf62b5da77fb55a40b",
+      "starts": [
+        0,
+        15898
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p336_198.wav"
+    },
+    {
+      "file": "p339_269.wav",
+      "speaker": "p339",
+      "noise": "restaurant",
+      "source_snr_db": 5,
+      "sha256": "185f7f96a9ef7593a9ffa176f02486c8caf38aa876b09967b7152fd200b678ab",
+      "starts": [
+        0,
+        25056
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p339_269.wav"
+    },
+    {
+      "file": "p341_097.wav",
+      "speaker": "p341",
+      "noise": "meeting",
+      "source_snr_db": 15,
+      "sha256": "1660a7fa1a91140d8eb99cc38e4b7d7cb844d060f84592b157e366a00e848af6",
+      "starts": [
+        0,
+        34336
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p341_097.wav"
+    },
+    {
+      "file": "p343_363.wav",
+      "speaker": "p343",
+      "noise": "station",
+      "source_snr_db": 15,
+      "sha256": "f3747548b14746fec343d4e2ca0402f708dfc614191076bbdacc91bc52cf17ca",
+      "starts": [
+        0,
+        35554
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p343_363.wav"
+    },
+    {
+      "file": "p345_246.wav",
+      "speaker": "p345",
+      "noise": "babble",
+      "source_snr_db": 0,
+      "sha256": "14549aa393b1df60e56cf68c1beb37c9ef73723718c3eefad3518e0ce391366d",
+      "starts": [
+        0,
+        24896
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p345_246.wav"
+    },
+    {
+      "file": "p351_274.wav",
+      "speaker": "p351",
+      "noise": "restaurant",
+      "source_snr_db": 0,
+      "sha256": "4c618ecaa8e3ea95531d53735f0e81038c94c02101390a5f5bd273d262a4716e",
+      "starts": [
+        0,
+        12277
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p351_274.wav"
+    },
+    {
+      "file": "p361_095.wav",
+      "speaker": "p361",
+      "noise": "kitchen",
+      "source_snr_db": 5,
+      "sha256": "88739fc351c723d70e7bcc24453f65ecc640f2dbd08ffec970dc5a21acf5dd25",
+      "starts": [
+        0,
+        26496
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p361_095.wav"
+    },
+    {
+      "file": "p363_307.wav",
+      "speaker": "p363",
+      "noise": "restaurant",
+      "source_snr_db": 15,
+      "sha256": "e04db0d1b7faecbff1b663a5ac9f9442b0653dfef3f68397e20164fe78237102",
+      "starts": [
+        0,
+        15773
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p363_307.wav"
+    },
+    {
+      "file": "p364_010.wav",
+      "speaker": "p364",
+      "noise": "car",
+      "source_snr_db": 10,
+      "sha256": "ce17d5bcf022228a9c06f2a954003e4525de20ef159c334438b7dc1dfc7b960c",
+      "starts": [
+        0,
+        36797
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p364_010.wav"
+    },
+    {
+      "file": "p374_245.wav",
+      "speaker": "p374",
+      "noise": "babble",
+      "source_snr_db": 5,
+      "sha256": "ce625c87894f35c3f7e21fc48afdc4579f77524426ff83b846ff3e73b84c0f46",
+      "starts": [
+        0,
+        18913
+      ],
+      "url": "https://huggingface.co/datasets/mrfakename/noisy-speech-files/resolve/02bc68c5ad97ca55b9b7f3a7edd101585b0434e3/noisy_trainset_56spk_wav/p374_245.wav"
+    }
+  ]
+}

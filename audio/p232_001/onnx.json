@@ -1,0 +1,11 @@
+{
+  "backend": "onnx",
+  "model_sha256": "59beeed2e854f208bacccc204906c42b27d1678f3946cc1a6a86e4669f8c6e62",
+  "input_sha256": "25e0cec158624ab8bcc2cfb7cba96917e092b96af7d04e441a8b9c9514c8e298",
+  "output_sha256": "f8d87cffc4ea7b204d33d10ceb6d8740190d66184daa264ee78359aae96ddba9",
+  "sample_rate": 16000,
+  "samples": 27861,
+  "aggregation": "50% overlap, periodic Hamming, summed without normalization",
+  "pcm16_clipped_samples": 0,
+  "peak_normalization": false
+}

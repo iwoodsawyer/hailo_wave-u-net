@@ -1,0 +1,35 @@
+{
+  "onnx_reexport": {
+    "sha256": "59beeed2e854f208bacccc204906c42b27d1678f3946cc1a6a86e4669f8c6e62",
+    "byte_identical_to_release": true,
+    "parity_cases": [
+      "silence",
+      "noise",
+      "tone",
+      "speech"
+    ]
+  },
+  "calibration_recreation": {
+    "archive_sha256": "7ab9de27d37c96a25edac2f2a730a108b7c534cc11a2a134ab35b65decf72319",
+    "array_sha256": "a9ab82c16c05b442c84c631173cde3507ccca1bcbde60384c4d49e769ef606b7",
+    "byte_identical_to_selected_build": true
+  },
+  "standalone_tests": {
+    "packaging": 4,
+    "overlap_add": 2,
+    "export": 2,
+    "passed": true
+  },
+  "fresh_hardware_demo_evaluation": {
+    "model_sha256": "9975c550fb25b1f0a3145950133790ee16ce5d6fca24d87b1a27c43c4bb6ccec",
+    "utterances": 2,
+    "backend": "Hailo-10H, HailoRT 5.5.0",
+    "outputs_finite": true
+  },
+  "dfc_entry_points": {
+    "version": "5.5.0",
+    "parse_quantize_compile_help_passed": true,
+    "full_recompile_in_this_packaging_task": false
+  },
+  "note": "The existing measured HEF was staged unchanged. It was not rebuilt during packaging. Tests and live demo inference validate the standalone scripts without rerunning expensive full calibration/compilation or 824-file evaluation."
+}

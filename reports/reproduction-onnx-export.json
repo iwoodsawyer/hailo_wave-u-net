@@ -1,0 +1,37 @@
+{
+  "checkpoint_sha256": "66cdd3a498c3b759dfe70e4d04b4783b8d326b641d554e4bb27b8e2b3bb8465d",
+  "reference_sha256": "d66a811a708b228a98b7f45ff250574d70b5a35621584ab17fc05db7249b43b8",
+  "input_shape": [
+    1,
+    1,
+    16384,
+    1
+  ],
+  "output_shape": [
+    1,
+    1,
+    16384,
+    1
+  ],
+  "sampling_rate": 16000,
+  "native_forward_unchanged": true,
+  "checks": {
+    "silence": {
+      "relative_error": 2.7190460968995467e-05,
+      "max_absolute_error": 3.3760443329811096e-09
+    },
+    "noise": {
+      "relative_error": 3.4326451441302197e-06,
+      "max_absolute_error": 1.1455267667770386e-07
+    },
+    "tone": {
+      "relative_error": 1.5144073586270679e-05,
+      "max_absolute_error": 4.383036866784096e-08
+    },
+    "speech": {
+      "relative_error": 4.4629902617998596e-07,
+      "max_absolute_error": 1.7881393432617188e-07
+    }
+  },
+  "hardware_execution_verified": false
+}

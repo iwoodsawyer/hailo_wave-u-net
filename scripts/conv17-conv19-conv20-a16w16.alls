@@ -1,0 +1,1 @@
+quantization_param([waveunet/conv17, waveunet/conv19, waveunet/conv20], precision_mode=a16_w16)

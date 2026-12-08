@@ -1,0 +1,14 @@
+{
+  "dataset": "Valentini-Botinhao VoiceBank-DEMAND",
+  "source": "https://doi.org/10.7488/ds/2117",
+  "mirror": "https://huggingface.co/datasets/mrfakename/noisy-speech-files",
+  "mirror_revision": "02bc68c5ad97ca55b9b7f3a7edd101585b0434e3",
+  "archives": {
+    "clean_testset_wav.zip": "b60bfc2b9df38466d8eb45057c087c6e5dee196c67a0ed7bca628ae2a8611c4e",
+    "noisy_testset_wav.zip": "ba4a893f45b627f15209ba30ab584dd495b3680cd6f216dd08d143a257611993"
+  },
+  "official_noisy_archive_prefix_verified_bytes": 16777216,
+  "paired_utterances": 824,
+  "speakers": ["p232", "p257"],
+  "note": "The mirror checksums were verified. Only the first 16 MiB of the original noisy archive was cross-checked before the slower original download was stopped."
+}
